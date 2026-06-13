@@ -1,5 +1,7 @@
 # CareerTrack Employee Management System
 
+Professional Java desktop application for managing employee records, built with Java Swing, OOP, CSV persistence, search, filtering, dashboard statistics, and clean project structure.
+
 CareerTrack is a professional Java desktop management system built with Java Swing.
 
 It is designed as a portfolio project for beginner and junior Java developers who want a complete project to upload to GitHub or run locally.
@@ -54,56 +56,3 @@ careertrack-employee-management-system/
     test/java/com/careertrack/
       EmployeeServiceTest.java
   data/
-```
-
-## How to Run on macOS or Linux
-
-Open the project folder in a terminal and run:
-
-```bash
-chmod +x run.sh
-./run.sh
-```
-
-## How to Run on Windows
-
-Double-click:
-
-```text
-run.bat
-```
-
-Or run it from Command Prompt:
-
-```bat
-run.bat
-```
-
-## Manual Compile Command
-
-```bash
-javac -d out $(find src/main/java -name "*.java")
-java -cp out com.careertrack.Main
-```
-
-## Run Test
-
-```bash
-javac -d out $(find src/main/java src/test/java -name "*.java")
-java -cp out com.careertrack.EmployeeServiceTest
-```
-
-## GitHub Repository Name Suggestion
-
-```text
-careertrack-employee-management-system-java
-```
-
-## Good Next Improvements
-
-- Add login screen
-- Add PostgreSQL database
-- Add Spring Boot REST API
-- Add JUnit tests
-- Add PDF export
-- Add Docker support
